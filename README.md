@@ -1,2 +1,2 @@
-# Live-Stream-Just-Weather-Christmas-Pictures
+# Live Stream Just Weather Christmas Pictures
 Pictures for the Live Stream Just Weather
